@@ -4,7 +4,7 @@
 
 # Hello, Techies!
 
-### I'm Drishti Kakkar
+### Welcome to my Tech World.
 
 *Building practical solutions at the intersection of technology, data and people.*
 
