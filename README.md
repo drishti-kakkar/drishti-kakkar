@@ -1,34 +1,43 @@
-# Hey, I'm Drishti Kakkar 👋
+# Drishti Kakkar
 
-### Software Engineering | Applied AI | Data Intelligence
+### Software Engineering | Applied AI | Data Intelligence | Public Relations
 
-I build practical software, explore applied AI, and turn ideas into products that solve real-world problems.
+Engineering student passionate about building practical software, exploring intelligent technologies, analysing data and creating meaningful connections through communication and collaboration.
 
-<p>
-  <a href="https://kakkar-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=flat-square&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/drishti-kakkar-13a1992b3/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/drishti-kakkar"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<p align="left">
+  <a href="https://kakkar-portfolio.vercel.app/">
+    <img src="https://cdn.simpleicons.org/vercel/000000" width="14" /> Visit Portfolio
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://www.linkedin.com/in/drishti-kakkar-13a1992b3/">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="14" /> Connect on LinkedIn
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/drishti-kakkar">
+    <img src="https://cdn.simpleicons.org/github/181717" width="14" /> View GitHub
+  </a>
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 Engineering student at **St. Francis Institute of Technology (SFIT), Mumbai**.
-- 💡 Interested in building full-stack applications, AI-powered products and data-driven solutions.
-- 🤖 Currently exploring **Generative AI, RAG, LLM applications and Agentic AI**.
-- 🛠️ Interested in backend engineering, frontend development, analytics and product thinking.
-- 🌱 Focused on continuous learning through hands-on projects, experimentation and collaboration.
+- Engineering student at **St. Francis Institute of Technology (SFIT), Mumbai**.
+- Interested in full-stack development, applied AI, machine learning and data analytics.
+- Exploring **Generative AI, Retrieval-Augmented Generation (RAG), LLM applications and Agentic AI**.
+- Experienced in student leadership, public relations, content strategy and event coordination.
+- Interested in connecting technology, analytical thinking and product development to solve real-world problems.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🎓 EduPulse
+
 **Academic Assessment & Intelligence Platform**
 
 `React` `TypeScript` `FastAPI` `PostgreSQL`
@@ -44,6 +53,7 @@ I build practical software, explore applied AI, and turn ideas into products tha
 <td width="50%" valign="top">
 
 ### 🧭 Career GPS AI
+
 **AI-Powered Career Intelligence Platform**
 
 `Next.js` `FastAPI` `Python` `Groq` `Llama 3.3`
@@ -61,6 +71,7 @@ I build practical software, explore applied AI, and turn ideas into products tha
 <td width="50%" valign="top">
 
 ### 🛡️ CyberGuard AI
+
 **AI-Powered Cybersecurity Analysis**
 
 `Python` `OCR` `AI APIs`
@@ -76,6 +87,7 @@ I build practical software, explore applied AI, and turn ideas into products tha
 <td width="50%" valign="top">
 
 ### 🎬 Netflix Intelligence Dashboard
+
 **Interactive Data Analytics Dashboard**
 
 `Python` `Streamlit` `Pandas` `Plotly`
@@ -93,7 +105,7 @@ I build practical software, explore applied AI, and turn ideas into products tha
 
 ---
 
-## 🧰 Technical Skills & Tools
+## Technical Skills
 
 **Programming Languages**
 
@@ -136,7 +148,7 @@ I build practical software, explore applied AI, and turn ideas into products tha
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
 
-**Developer Tools, Deployment & Analytics**
+**Tools, Deployment & Analytics**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -148,48 +160,48 @@ I build practical software, explore applied AI, and turn ideas into products tha
 
 ---
 
-## 🧪 Other Engineering Projects
+## Other Engineering Projects
 
-| Project | Focus |
+| Project | Description |
 |---|---|
-| **SheShield** | Women's safety application with gesture-based SOS and GPS tracking |
-| **Janaushadhi AI Chatbot** | WhatsApp-based medicine discovery chatbot |
-| **Secure Smart Locker** | IoT-based smart locker with OTP authentication and contactless delivery |
-| **Hand Recognition** | Computer vision using OpenCV and MediaPipe |
-| **Titanic Data Analysis** | Exploratory data analysis and machine learning |
-| **COVID-19 Data Analysis** | Data preprocessing, analysis and visualization |
-| **AI Tic-Tac-Toe** | Game logic and introductory AI concepts |
-| **Python GUI Calculator** | Desktop application using Tkinter |
+| SheShield | Women's safety application with gesture-based SOS and GPS tracking |
+| Janaushadhi AI Chatbot | WhatsApp-based medicine discovery chatbot |
+| Secure Smart Locker | IoT-based smart locker with OTP authentication |
+| Hand Recognition | Computer vision using OpenCV and MediaPipe |
+| Titanic Data Analysis | Exploratory data analysis and machine learning |
+| COVID-19 Data Analysis | Data preprocessing and visualization |
+| AI Tic-Tac-Toe | Game logic and introductory AI concepts |
+| Python GUI Calculator | Desktop application using Tkinter |
 
 ---
 
-## 💼 Experience
+## Experience
 
 **AI Intern — InAmigos Foundation**  
 *Current*
+
 - Currently undertaking an AI internship.
 
 **Copywriting Intern — EvolvEd**
+
 - Digital content, public relations and LinkedIn communication.
 - Content development and HTML emailers.
 
 **Data Science & Analytics Intern — Remarkskill × IIT Hyderabad**
+
 - Data preprocessing, exploratory data analysis and visualization.
 
 **Assistant Director — Final Cut Studio & Production**
+
 - Contributed to creative production and team coordination for a SAREGAMA music video.
 
 **Teaching Assistant & Exam Invigilator — Arihant Academy**
+
 - Academic support, student mentoring and examination coordination.
 
 ---
 
-## 🌟 Leadership & Responsibilities
-
-![NSS Head](https://img.shields.io/badge/NSS_Head-SFIT_2026--27-176B87?style=flat-square)
-![CSI Vice Chairperson](https://img.shields.io/badge/CSI_Vice_Chairperson-SFIT_2026--27-6554C0?style=flat-square)
-![Former CSI & GDG PR Executive](https://img.shields.io/badge/Former_PR_Executive-CSI_%26_GDG-397A67?style=flat-square)
-![Former Alumni Committee Joint Head](https://img.shields.io/badge/Former_PR_%26_Social_Media_Joint_Head-SFIT_Alumni_Association-B7791F?style=flat-square)
+## Leadership & Responsibilities
 
 - **NSS Head — SFIT (2026–27):** Leading 200+ student volunteers and coordinating community outreach and social-impact initiatives.
 - **CSI SFIT Vice Chairperson (2026–27):** Supporting technical communities, student engagement and events.
@@ -198,7 +210,7 @@ I build practical software, explore applied AI, and turn ideas into products tha
 
 ---
 
-## 🏆 Achievements & Recognition
+## Achievements & Recognition
 
 - **Colloquium'26:** Second Consolation — Team Leader.
 - **Samadhan Ideathon:** Top 5 — Team Leader.
@@ -208,22 +220,22 @@ I build practical software, explore applied AI, and turn ideas into products tha
 
 ---
 
-## 🎨 Beyond Code
+## Beyond Technology
 
-- **Creative & Design:** Canva, Adobe Photoshop, UI/UX, social media design and visual communication.
-- **Communication:** Copywriting, public speaking, anchoring, presentations and documentation.
-- **Research & Product:** Desk research, analytical thinking, proposal drafting and product ideation.
+- **Design:** Canva, Adobe Photoshop, UI/UX and visual communication.
+- **Public Relations & Communication:** Copywriting, content strategy, public speaking, anchoring and presentations.
+- **Research & Product:** Desk research, documentation, analytical thinking and proposal drafting.
 - **AI Productivity Tools:** ChatGPT, Gemini, Claude, Perplexity, Gamma, Blackbox, Bolt, Apify, Goose and HappyScribe.
 
 ---
 
-## 🔭 Currently Exploring
+## Currently Exploring
 
 `Generative AI` · `RAG` · `LLM Applications` · `Agentic AI` · `AI Workflows` · `Backend Engineering` · `System Design` · `Data Intelligence` · `Product Thinking`
 
 ---
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=drishti-kakkar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
@@ -237,12 +249,8 @@ I build practical software, explore applied AI, and turn ideas into products tha
 ---
 
 <p align="center">
-  <b>Building. Learning. Experimenting. Evolving.</b>
+  <b>Building meaningful things with technology.</b>
   <br/>
-  <i>Always curious about what technology can make possible.</i>
-</p>
-
-<p align="center">
   <a href="https://kakkar-portfolio.vercel.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/drishti-kakkar-13a1992b3/">LinkedIn</a> ·
   <a href="https://github.com/drishti-kakkar">GitHub</a>
