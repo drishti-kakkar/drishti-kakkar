@@ -1,32 +1,31 @@
-# Drishti Kakkar
+ <div align="center">
 
-### Software Engineering | Applied AI | Data Intelligence | Public Relations
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:29245C,100:8B5CF6&height=220&section=header&text=Drishti%20Kakkar&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20%7C%20Applied%20AI%20%7C%20Data%20Intelligence%20%7C%20Public%20Relations&descSize=14&descAlignY=60&animation=fadeIn" />
 
-Engineering student passionate about building practical software, exploring intelligent technologies, analysing data and creating meaningful connections through communication and collaboration.
+# Hello, Techies!
 
-<p align="left">
-  <a href="https://kakkar-portfolio.vercel.app/">
-    <img src="https://cdn.simpleicons.org/vercel/000000" width="14" /> Visit Portfolio
-  </a>
-  &nbsp; | &nbsp;
-  <a href="https://www.linkedin.com/in/drishti-kakkar-13a1992b3/">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="14" /> Connect on LinkedIn
-  </a>
-  &nbsp; | &nbsp;
-  <a href="https://github.com/drishti-kakkar">
-    <img src="https://cdn.simpleicons.org/github/181717" width="14" /> View GitHub
-  </a>
-</p>
+### I'm Drishti Kakkar
+
+*Building practical solutions at the intersection of technology, data and people.*
+
+<a href="https://kakkar-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Visit%20Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/drishti-kakkar-13a1992b3/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/drishti-kakkar"><img src="https://img.shields.io/badge/View%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</div>
 
 ---
 
 ## About Me
 
-- Engineering student at **St. Francis Institute of Technology (SFIT), Mumbai**.
-- Interested in full-stack development, applied AI, machine learning and data analytics.
-- Exploring **Generative AI, Retrieval-Augmented Generation (RAG), LLM applications and Agentic AI**.
-- Experienced in student leadership, public relations, content strategy and event coordination.
-- Interested in connecting technology, analytical thinking and product development to solve real-world problems.
+I'm an Information Technology engineering student at **St. Francis Institute of Technology (SFIT), Mumbai**, interested in building technology that solves practical problems.
+
+- Developing full-stack applications and exploring applied AI.
+- Working with Generative AI, RAG, LLM applications and agentic workflows.
+- Exploring data analytics, intelligent systems and product thinking.
+- Passionate about the intersection of technology, creativity, communication and leadership.
+
+**My approach:** Learn by building, experiment with emerging technologies and turn ideas into working solutions.
 
 ---
 
@@ -42,12 +41,14 @@ Engineering student passionate about building practical software, exploring inte
 
 `React` `TypeScript` `FastAPI` `PostgreSQL`
 
-- Academic and institutional management workflows.
-- Role-based Admin, Teacher and Student architecture.
-- Assessment and evaluation workflows.
-- Performance analytics and learning-gap identification.
+A platform designed to streamline academic and institutional workflows.
 
-**Status:** In Development
+- Role-based Admin, Teacher and Student architecture.
+- Academic structure and assessment management.
+- Evaluation and performance analytics.
+- Learning-gap identification.
+
+<sub>In Development</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -58,12 +59,14 @@ Engineering student passionate about building practical software, exploring inte
 
 `Next.js` `FastAPI` `Python` `Groq` `Llama 3.3`
 
-- AI-powered resume and GitHub profile analysis.
+An AI-driven platform for career exploration and professional growth.
+
+- Resume and GitHub profile analysis.
 - Career roadmaps and skill-gap insights.
 - Job discovery and LinkedIn optimization.
 - Interview preparation and AI career advisor.
 
-[Live Application](https://careergps-frontend.vercel.app/) · [Project Website](https://career-gps-ai.vercel.app/)
+[Live Application](https://careergps-frontend.vercel.app/) · [Website](https://career-gps-ai.vercel.app/)
 
 </td>
 </tr>
@@ -76,8 +79,10 @@ Engineering student passionate about building practical software, exploring inte
 
 `Python` `OCR` `AI APIs`
 
+Exploring AI-assisted analysis of suspicious digital content.
+
 - Suspicious message and URL analysis.
-- Screenshot-based text extraction using OCR.
+- OCR-based screenshot text extraction.
 - Spam and deepfake-related analysis.
 - Visual threat insights.
 
@@ -92,9 +97,11 @@ Engineering student passionate about building practical software, exploring inte
 
 `Python` `Streamlit` `Pandas` `Plotly`
 
-- Interactive Netflix content exploration.
-- Dynamic filters and KPI metrics.
-- Genre and content distribution insights.
+An interactive dashboard for exploring Netflix content data.
+
+- Content exploration and dynamic filters.
+- KPI metrics and genre analysis.
+- Content distribution insights.
 - Data-driven visual storytelling.
 
 [Project Repository](ADD_NETFLIX_LINK)
@@ -111,102 +118,85 @@ Engineering student passionate about building practical software, exploring inte
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Web Development & Frameworks**
+**Web & Backend Development**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**AI, Machine Learning & Data Science**
+**AI, Machine Learning & Data**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
-**Databases & Data Management**
+**Databases, Tools & Platforms**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
-
-**Tools, Deployment & Analytics**
-
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-
----
-
-## Other Engineering Projects
-
-| Project | Description |
-|---|---|
-| SheShield | Women's safety application with gesture-based SOS and GPS tracking |
-| Janaushadhi AI Chatbot | WhatsApp-based medicine discovery chatbot |
-| Secure Smart Locker | IoT-based smart locker with OTP authentication |
-| Hand Recognition | Computer vision using OpenCV and MediaPipe |
-| Titanic Data Analysis | Exploratory data analysis and machine learning |
-| COVID-19 Data Analysis | Data preprocessing and visualization |
-| AI Tic-Tac-Toe | Game logic and introductory AI concepts |
-| Python GUI Calculator | Desktop application using Tkinter |
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 
 ---
 
 ## Experience
 
-**AI Intern — InAmigos Foundation**  
-*Current*
-
-- Currently undertaking an AI internship.
-
-**Copywriting Intern — EvolvEd**
-
-- Digital content, public relations and LinkedIn communication.
-- Content development and HTML emailers.
-
-**Data Science & Analytics Intern — Remarkskill × IIT Hyderabad**
-
-- Data preprocessing, exploratory data analysis and visualization.
-
-**Assistant Director — Final Cut Studio & Production**
-
-- Contributed to creative production and team coordination for a SAREGAMA music video.
-
-**Teaching Assistant & Exam Invigilator — Arihant Academy**
-
-- Academic support, student mentoring and examination coordination.
+| Role | Organisation | Focus |
+|---|---|---|
+| AI Intern | InAmigos Foundation | Artificial Intelligence |
+| Copywriting Intern | EvolvEd | Content, PR and communication |
+| Data Science & Analytics Intern | Remarkskill × IIT Hyderabad | Data preprocessing, EDA and visualisation |
+| Assistant Director | Final Cut Studio & Production | Creative production and team coordination |
+| Teaching Assistant & Exam Invigilator | Arihant Academy | Academic support and mentoring |
 
 ---
 
 ## Leadership & Responsibilities
 
-- **NSS Head — SFIT (2026–27):** Leading 200+ student volunteers and coordinating community outreach and social-impact initiatives.
-- **CSI SFIT Vice Chairperson (2026–27):** Supporting technical communities, student engagement and events.
-- **Former PR Executive — CSI & GDG SFIT.**
-- **Former PR & Social Media Joint Head — SFIT Alumni Association Committee.**
+<details open>
+<summary><b>Student Leadership</b></summary>
+
+**NSS Head — SFIT (2026–27)**
+
+Leading 200+ student volunteers, coordinating community outreach and contributing to social-impact initiatives.
+
+**Vice Chairperson — CSI SFIT (2026–27)**
+
+Supporting technical community initiatives, student engagement and event coordination.
+
+</details>
+
+<details>
+<summary><b>Previous Responsibilities</b></summary>
+
+**Former PR Executive — CSI & GDG SFIT**
+
+Contributed to public relations, social media communication and community engagement.
+
+**Former PR & Social Media Joint Head — SFIT Alumni Association Committee**
+
+Worked on alumni communication, content and social media initiatives.
+
+</details>
 
 ---
 
@@ -214,44 +204,59 @@ Engineering student passionate about building practical software, exploring inte
 
 - **Colloquium'26:** Second Consolation — Team Leader.
 - **Samadhan Ideathon:** Top 5 — Team Leader.
-- **Smart India Hackathon 2026:** Participated as Team Leader with **JivSanket**.
-- **Smart India Hackathon 2025:** Participated with an idea presentation.
-- **Agastya Foundation × JPMorgan Chase:** Contributed to an engineering mentorship initiative supporting government-school students.
+- **Smart India Hackathon 2026:** Participated as Team Leader with project JivSanket.
+- **Smart India Hackathon 2025:** Participated.
+- **Agastya Foundation × JPMorgan Chase:** Contributed to an engineering mentorship initiative for government-school students.
 
 ---
 
 ## Beyond Technology
 
-- **Design:** Canva, Adobe Photoshop, UI/UX and visual communication.
-- **Public Relations & Communication:** Copywriting, content strategy, public speaking, anchoring and presentations.
-- **Research & Product:** Desk research, documentation, analytical thinking and proposal drafting.
-- **AI Productivity Tools:** ChatGPT, Gemini, Claude, Perplexity, Gamma, Blackbox, Bolt, Apify, Goose and HappyScribe.
+| Area | Interests & Tools |
+|---|---|
+| Design | Canva, Photoshop, UI/UX and visual communication |
+| Communication | Copywriting, content strategy, public speaking and anchoring |
+| Research & Product | Desk research, documentation, analytical thinking and proposal drafting |
+| AI Productivity | ChatGPT, Gemini, Claude, Perplexity, Gamma, Blackbox, Bolt and automation tools |
 
 ---
 
 ## Currently Exploring
 
-`Generative AI` · `RAG` · `LLM Applications` · `Agentic AI` · `AI Workflows` · `Backend Engineering` · `System Design` · `Data Intelligence` · `Product Thinking`
+<div align="center">
+
+`Generative AI` · `RAG` · `LLM Applications` · `Agentic AI`
+
+`AI Workflows` · `Backend Engineering` · `System Design`
+
+`Data Intelligence` · `Product Thinking`
+
+</div>
 
 ---
 
 ## GitHub Activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=drishti-kakkar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drishti-kakkar&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=drishti-kakkar&theme=tokyonight&hide_border=true" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=drishti-kakkar&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://streak-stats.demolab.com?user=drishti-kakkar&theme=transparent&hide_border=true" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=drishti-kakkar&theme=github-compact&hide_border=true" />
+
+</div>
 
 ---
 
-<p align="center">
-  <b>Building meaningful things with technology.</b>
-  <br/>
-  <a href="https://kakkar-portfolio.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/drishti-kakkar-13a1992b3/">LinkedIn</a> ·
-  <a href="https://github.com/drishti-kakkar">GitHub</a>
-</p>
+<div align="center">
+
+### Building meaningful things with technology.
+
+[Portfolio](https://kakkar-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/drishti-kakkar-13a1992b3/) · [GitHub](https://github.com/drishti-kakkar)
+
+<sub>Thanks for visiting my profile!</sub>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:29245C,100:0B1020&height=100&section=footer" />
